@@ -1,0 +1,31 @@
+C:\Users\LENOVO\OneDrive\Documents\sil\bin\Debug\net5.0\sil.exe
+C:\Users\LENOVO\OneDrive\Documents\sil\bin\Debug\net5.0\sil.deps.json
+C:\Users\LENOVO\OneDrive\Documents\sil\bin\Debug\net5.0\sil.runtimeconfig.json
+C:\Users\LENOVO\OneDrive\Documents\sil\bin\Debug\net5.0\sil.runtimeconfig.dev.json
+C:\Users\LENOVO\OneDrive\Documents\sil\bin\Debug\net5.0\sil.dll
+C:\Users\LENOVO\OneDrive\Documents\sil\bin\Debug\net5.0\sil.pdb
+C:\Users\LENOVO\OneDrive\Documents\sil\obj\Debug\net5.0\sil.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\OneDrive\Documents\sil\obj\Debug\net5.0\sil.AssemblyInfoInputs.cache
+C:\Users\LENOVO\OneDrive\Documents\sil\obj\Debug\net5.0\sil.AssemblyInfo.cs
+C:\Users\LENOVO\OneDrive\Documents\sil\obj\Debug\net5.0\sil.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\OneDrive\Documents\sil\obj\Debug\net5.0\sil.dll
+C:\Users\LENOVO\OneDrive\Documents\sil\obj\Debug\net5.0\ref\sil.dll
+C:\Users\LENOVO\OneDrive\Documents\sil\obj\Debug\net5.0\sil.pdb
+C:\Users\LENOVO\OneDrive\Documents\sil\obj\Debug\net5.0\sil.genruntimeconfig.cache
+C:\Users\LENOVO\OneDrive\Documents\sil\obj\Debug\net5.0\sil.csproj.AssemblyReference.cache
+C:\Users\LENOVO\OneDrive\Documents\sil\obj\Debug\net5.0\refint\sil.dll
+C:\Users\LENOVO\OneDrive\Documents\X PPLG 2\DPLG\sil\bin\Debug\net5.0\sil.exe
+C:\Users\LENOVO\OneDrive\Documents\X PPLG 2\DPLG\sil\bin\Debug\net5.0\sil.deps.json
+C:\Users\LENOVO\OneDrive\Documents\X PPLG 2\DPLG\sil\bin\Debug\net5.0\sil.runtimeconfig.json
+C:\Users\LENOVO\OneDrive\Documents\X PPLG 2\DPLG\sil\bin\Debug\net5.0\sil.runtimeconfig.dev.json
+C:\Users\LENOVO\OneDrive\Documents\X PPLG 2\DPLG\sil\bin\Debug\net5.0\sil.dll
+C:\Users\LENOVO\OneDrive\Documents\X PPLG 2\DPLG\sil\bin\Debug\net5.0\sil.pdb
+C:\Users\LENOVO\OneDrive\Documents\X PPLG 2\DPLG\sil\obj\Debug\net5.0\sil.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\OneDrive\Documents\X PPLG 2\DPLG\sil\obj\Debug\net5.0\sil.AssemblyInfoInputs.cache
+C:\Users\LENOVO\OneDrive\Documents\X PPLG 2\DPLG\sil\obj\Debug\net5.0\sil.AssemblyInfo.cs
+C:\Users\LENOVO\OneDrive\Documents\X PPLG 2\DPLG\sil\obj\Debug\net5.0\sil.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\OneDrive\Documents\X PPLG 2\DPLG\sil\obj\Debug\net5.0\sil.dll
+C:\Users\LENOVO\OneDrive\Documents\X PPLG 2\DPLG\sil\obj\Debug\net5.0\refint\sil.dll
+C:\Users\LENOVO\OneDrive\Documents\X PPLG 2\DPLG\sil\obj\Debug\net5.0\sil.pdb
+C:\Users\LENOVO\OneDrive\Documents\X PPLG 2\DPLG\sil\obj\Debug\net5.0\sil.genruntimeconfig.cache
+C:\Users\LENOVO\OneDrive\Documents\X PPLG 2\DPLG\sil\obj\Debug\net5.0\ref\sil.dll
